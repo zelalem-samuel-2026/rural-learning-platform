@@ -1,7 +1,7 @@
 import type { Lang } from './types';
 
 const en = {
-  brand: 'Lerna',
+  brand: 'Rebun',
   tagline: 'Learn · Practice · Grow',
 
   nav: {
@@ -45,7 +45,7 @@ const en = {
     chooseGradeHint: 'Select your grade to start learning',
     subjectsTitle: 'What you can learn',
     subjectsSubtitle: 'Three subjects, clear lessons, real understanding',
-    whyTitle: 'Why students love Lerna',
+    whyTitle: 'Why students love Rebun',
     whySubtitle: 'Designed for your success',
     feature1Title: 'Works offline',
     feature1Desc: 'Save lessons and study without internet. Your progress is always safe.',

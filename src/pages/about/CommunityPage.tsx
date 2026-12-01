@@ -42,7 +42,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
           transition: 'all 0.2s ease'
         }}
       >
-        ← Back to About Lerna
+        ← Back to About Rebun
       </button>
 
       {/* 2. HERO HEADER & PRIMARY CTA */}
@@ -59,7 +59,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
           marginBottom: '1rem',
           textTransform: 'uppercase'
         }}>
-          👥 Lerna Student Ambassador Movement
+          👥 Rebun Student Ambassador Movement
         </div>
         
         <h1 style={{
@@ -69,7 +69,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
           lineHeight: '1.25',
           marginBottom: '1rem'
         }}>
-          Become a <span style={{ background: 'linear-gradient(135deg, #0284c7, #0d9488)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Lerna Ambassador</span>
+          Become a <span style={{ background: 'linear-gradient(135deg, #0284c7, #0d9488)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Rebun Ambassador</span>
         </h1>
         
         <p style={{
@@ -132,7 +132,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
             <p style={{ fontSize: '0.85rem', fontWeight: 600, color: '#ea580c', marginBottom: '1rem' }}>(50+ Students Reached)</p>
             <ul style={{ paddingLeft: '1.2rem', margin: 0, color: '#475569', fontSize: '0.92rem', lineHeight: '1.6' }}>
               <li>Official Digital Certificate</li>
-              <li>Lerna Community Ambassador Badge</li>
+              <li>Rebun Community Ambassador Badge</li>
               <li>Access to Regional Ambassador Group</li>
             </ul>
           </div>
@@ -150,7 +150,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
             <p style={{ fontSize: '0.85rem', fontWeight: 600, color: '#64748b', marginBottom: '1rem' }}>(100+ Students Reached)</p>
             <ul style={{ paddingLeft: '1.2rem', margin: 0, color: '#475569', fontSize: '0.92rem', lineHeight: '1.6' }}>
               <li>Verified Leadership Certificate</li>
-              <li>Featured Spot on Lerna Platform</li>
+              <li>Featured Spot on Rebun Platform</li>
               <li>Priority Support & Special Event Invites</li>
             </ul>
           </div>
@@ -169,7 +169,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
             <ul style={{ paddingLeft: '1.2rem', margin: 0, color: '#475569', fontSize: '0.92rem', lineHeight: '1.6' }}>
               <li>LinkedIn Badge + Recommendation</li>
               <li>Official Recommendation Letter</li>
-              <li>Exclusive Lerna Ambassador Swag/Merch</li>
+              <li>Exclusive Rebun Ambassador Swag/Merch</li>
             </ul>
           </div>
 
@@ -187,7 +187,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
             <ul style={{ paddingLeft: '1.2rem', margin: 0, color: '#475569', fontSize: '0.92rem', lineHeight: '1.6' }}>
               <li>Executive Recommendation Letter</li>
               <li>Scholarship Application Assistance</li>
-              <li>Direct Mentorship with Lerna Core Team</li>
+              <li>Direct Mentorship with Rebun Core Team</li>
             </ul>
           </div>
         </div>
@@ -220,7 +220,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
               TOP 10 AMBASSADORS NATIONALLY
             </h3>
             <ul style={{ paddingLeft: '1.2rem', margin: 0, color: '#166534', fontSize: '0.92rem', lineHeight: '1.6' }}>
-              <li>Featured on official Lerna website & social media</li>
+              <li>Featured on official Rebun website & social media</li>
               <li>National Certificate of Educational Excellence</li>
               <li>Personalized Recommendation Letter for Universities</li>
             </ul>
@@ -331,7 +331,7 @@ export const CommunityPage: React.FC<CommunityPageProps> = ({ onBack }) => {
           Ready to Start Your Leadership Journey? 🚀
         </h2>
         <p style={{ fontSize: '1rem', color: '#94a3b8', maxWidth: '600px', margin: '0 auto 1.8rem auto', lineHeight: '1.6' }}>
-          አምባሳደር እና ተሳታፊ በመሆን ከ Lerna ጋር ለመስራት ከታች ያለውን አጭር ፎርም ይሙሉ!
+          አምባሳደር እና ተሳታፊ በመሆን ከ Rebun ጋር ለመስራት ከታች ያለውን አጭር ፎርም ይሙሉ!
         </p>
 
         <a

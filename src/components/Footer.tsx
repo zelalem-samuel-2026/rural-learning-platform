@@ -65,7 +65,7 @@ export function Footer({ navigate }: FooterProps) {
 
         <hr className="mt-10 border-0 border-t border-ink-800" />
         <div className="pt-6 text-center">
-          <p className="text-sm text-ink-400">© 2026 Lerna. All rights reserved.</p>
+          <p className="text-sm text-ink-400">© 2026 Rebun. All rights reserved.</p>
         </div>
       </div>
     </footer>

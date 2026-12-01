@@ -222,7 +222,7 @@ export function HomePage({ navigate }: HomePageProps) {
             <img
               key={src}
               src={src}
-              alt={`Welcome to Lerna Learning Platform - Slide ${index + 1}`}
+              alt={`Welcome to Rebun Learning Platform - Slide ${index + 1}`}
               className={`absolute inset-0 w-full h-full object-cover bg-cover bg-center transition-opacity duration-1000 ease-in-out ${
                 index === currentSlide ? 'opacity-100' : 'opacity-0'
               }`}
@@ -253,7 +253,7 @@ export function HomePage({ navigate }: HomePageProps) {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
           <div className="max-w-2xl text-center lg:text-left">
             <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold text-ink-900 leading-[1.15] mb-6 text-balance">
-              Welcome to Lerna Learning Platform
+              Welcome to Rebun Learning Platform
             </h1>
             <span className="inline-flex items-center gap-1.5 bg-primary-50 text-primary-700 border border-primary-200 px-3.5 py-1.5 rounded-full text-sm font-semibold mb-6">
               <Sparkles className="w-4 h-4 text-primary-600" />

@@ -34,7 +34,7 @@ export const LearningWithoutBarriersPage: React.FC<LearningWithoutBarriersPagePr
           fontWeight: 600
         }}
       >
-        ← Back to About Lerna
+        ← Back to About Rebun
       </button>
 
       {/* Main Educational Barriers Header & Grid */}

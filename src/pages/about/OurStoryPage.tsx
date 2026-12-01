@@ -28,7 +28,7 @@ export const OurStoryPage: React.FC<OurStoryPageProps> = ({ onBack }) => {
           fontWeight: 600
         }}
       >
-        ← Back to About Lerna
+        ← Back to About Rebun
       </button>
 
       {/* 1. THE EDUCATIONAL GAP */}

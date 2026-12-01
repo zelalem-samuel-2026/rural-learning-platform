@@ -49,7 +49,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           margin: '0 auto', 
           lineHeight: '1.6' 
         }}>
-          {aboutContent.hero?.subtitle || 'Lerna is an open-access educational platform built to bridge learning gaps, empower students, and make quality education available wherever you are.'}
+          {aboutContent.hero?.subtitle || 'Rebun is an open-access educational platform built to bridge learning gaps, empower students, and make quality education available wherever you are.'}
         </p>
       </div>
 
@@ -67,7 +67,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           👋 We’d Love to Hear From You!
         </h2>
         <p style={{ color: '#0f172a', fontSize: '1.05rem', maxWidth: '650px', margin: '0 auto 1.5rem auto', lineHeight: '1.6' }}>
-          ይህ መድረክ የተገነባው ለእርስዎ ነው! ስለ Lerna ያሎትን ሀሳብ፣ አስተያየት (Feedback) ወይም አብሮ የመስራት ፍላጎት ካሎት እባክዎ ያነጋግሩን። አብረን ትምህርትን ለሁሉም ተደራሽ እናድርግ!
+          ይህ መድረክ የተገነባው ለእርስዎ ነው! ስለ Rebun ያሎትን ሀሳብ፣ አስተያየት (Feedback) ወይም አብሮ የመስራት ፍላጎት ካሎት እባክዎ ያነጋግሩን። አብረን ትምህርትን ለሁሉም ተደራሽ እናድርግ!
         </p>
         <a
           href="mailto:info@lerna.et"

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { supabase } from './lib/supabase';
 import { Lock, Mail, AlertCircle } from 'lucide-react';
 
-export const Login = ({ onLoginSuccess }: { onLoginSuccess?: () => void }) => {
+export const Login = ({ onLoginSuccess }: { onLoginSuccess: () => void }) => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
@@ -22,14 +22,12 @@ export const Login = ({ onLoginSuccess }: { onLoginSuccess?: () => void }) => {
       if (error) throw error;
 
       if (data.session) {
-        if (onLoginSuccess) {
-          onLoginSuccess();
-        } else {
-          window.location.href = '/admin';
-        }
+        onLoginSuccess();
       }
-    } catch (err: any) {
-      setError(err.message || 'መግባት አልተቻለም! እባክዎ ኢሜይል እና ፓስወርድዎን ያረጋግጡ።');
+    } catch (err: unknown) {
+      setError(err instanceof Error && err.message
+        ? err.message
+        : 'መግባት አልተቻለም! እባክዎ ኢሜይል እና ፓስወርድዎን ያረጋግጡ።');
     } finally {
       setLoading(false);
     }

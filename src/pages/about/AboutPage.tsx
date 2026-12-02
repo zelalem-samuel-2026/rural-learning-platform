@@ -70,7 +70,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
           ይህ መድረክ የተገነባው ለእርስዎ ነው! ስለ Rebun ያሎትን ሀሳብ፣ አስተያየት (Feedback) ወይም አብሮ የመስራት ፍላጎት ካሎት እባክዎ ያነጋግሩን። አብረን ትምህርትን ለሁሉም ተደራሽ እናድርግ!
         </p>
         <a
-          href="mailto:info@lerna.et"
+          href="mailto:info@rebun.et"
           style={{
             display: 'inline-flex',
             alignItems: 'center',
@@ -94,7 +94,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
             e.currentTarget.style.boxShadow = '0 4px 14px rgba(14, 165, 233, 0.3)'; 
           }}
         >
-          ✉️ info@lerna.et
+          ✉️ info@rebun.et
         </a>
       </div>
 
